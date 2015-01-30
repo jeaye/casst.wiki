@@ -4,6 +4,8 @@ The casst wiki provides detailed information on various casst APIs which you'll 
 # Directory
   * [Home](https://github.com/EyeballNetworks/casst/wiki)
     *Provides an overview and introduction to the wiki*
+  * [lvalues and rvalues](https://github.com/EyeballNetworks/casst/wiki/concept/lvalue_rvalue)
+    *Provides an overview and introduction to the wiki*
 
 # Contributing
 To clone this wiki for editing:
