@@ -8,7 +8,7 @@ a = "foo"; // a: lvalue; "foo": rvalue
 ```
 ## In casst
 ```cpp
-casst::equal("a", "foo")
+casst::equal("a", "foo") // yields: a = 'foo'
 ```
 
 In the above example, casst knows that `"foo"` is an rvalue because it's on the right hand side of an `=`. With that said, lvalues _can_ be on the right hand side. In this case, you let casst know by wrapping the string literal in something the binds to an lvalue. Like in C++, lvalue binding is stronger than rvalue.
@@ -29,9 +29,13 @@ s = { "foo", "bar" } + s;
 // assumes the right side is an rvalue.
 casst::equal("s", casst::sum("s", casst::json::set{ "foo", "bar" }))
 
+// yields: s = s + { 'foo', 'bar' }
+
 // When s, an lvalue, is on the right, you need to explicitly tell casst that it's an lvalue.
 // If you don't it will treat s as an rvalue, making it a quoted string literal
 casst::equal("s", casst::sum(casst::json::set{ "foo", "bar" }, casst::column("s")))
+
+// yields: s = { 'foo', 'bar' } + s
 ```
 
 ## `casst::column`
@@ -42,8 +46,8 @@ As one last example, we'll consider row splices. Row splices are tuple-like sets
 
 ## In casst
 ```cpp
-casst::row_slice(casst::column("foo"), casst::column("bar")) // lvalues: ( foo, bar )
-casst::row_slice("foo", "bar") // rvalues: ( 'foo', 'bar' )
+casst::row_slice(casst::column("foo"), casst::column("bar")) // yields lvalues: ( foo, bar )
+casst::row_slice("foo", "bar") // yields rvalues: ( 'foo', 'bar' )
 ```
 
 So, to compare two row slices, one full of lvalues, the other full of rvalues, you need to fill the lvalue row slice with columns. Otherwise, the row slice will assume all items are rvalues.
@@ -56,5 +60,5 @@ casst::equal
   casst::row_slice("spam", "jazz")
 )
 
-// ( foo, bar ) = ( 'spam', 'jazz' )
+// yields: ( foo, bar ) = ( 'spam', 'jazz' )
 ```
