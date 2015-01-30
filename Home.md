@@ -14,6 +14,8 @@ The casst wiki provides detailed information on various casst APIs which you'll 
       *Outlines the select API*
     * [update](https://github.com/EyeballNetworks/casst/wiki/update)
       *Outlines the update API*
+    * [insert](https://github.com/EyeballNetworks/casst/wiki/insert)
+      *Outlines the insert API*
     * [and](https://github.com/EyeballNetworks/casst/wiki/and)
       *Describes how to logically combine items with AND*
 
