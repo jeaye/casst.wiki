@@ -8,7 +8,7 @@ casst::select("foo", "bar").from("kitty").
   where
   (
     casst::equal("spam", "eggs"),
-    casst::and_(), // nullary and is used in-place
+    casst::and_(), // nullary AND is used in-place
     casst::equal("kind", "jazz")
   )
 
@@ -20,7 +20,7 @@ casst::select("foo", "bar").from("kitty").
 casst::select("foo", "bar").from("kitty").
   where
   (
-    casst::and_ // places an and between each of its params
+    casst::and_ // places an AND between each of its params
     (
       casst::equal("spam", "eggs"),
       casst::equal("kind", "jazz"),
