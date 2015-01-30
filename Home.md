@@ -4,8 +4,16 @@ The casst wiki provides detailed information on various casst APIs which you'll 
 # directory
   * [Home](https://github.com/EyeballNetworks/casst/wiki)
     *Provides an overview and introduction to the wiki*
-  * [lvalues and rvalues](https://github.com/EyeballNetworks/casst/wiki/lvalue_rvalue)
-    *Explains how casst knows when to quote strings and how to think about expressions*
+  * concepts
+    * [lvalues and rvalues](https://github.com/EyeballNetworks/casst/wiki/lvalue_rvalue)
+      *Explains how casst knows when to quote strings and how to think about expressions*
+    * [string building](https://github.com/EyeballNetworks/casst/wiki/to_string)
+      *Defines how to turn queries into actual strings*
+  * API
+    * [select](https://github.com/EyeballNetworks/casst/wiki/select)
+      *Outlines the select API*
+    * [and](https://github.com/EyeballNetworks/casst/wiki/and)
+      *Describes how to logically combine items with AND*
 
 # contributing
 To clone this wiki for editing:
