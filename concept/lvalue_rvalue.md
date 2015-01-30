@@ -32,7 +32,7 @@ casst::equal("s", casst::sum("s", casst::json::set{ "foo", "bar" }))
 // yields: s = s + { 'foo', 'bar' }
 
 // When s, an lvalue, is on the right, you need to explicitly tell
-// casst that it's an lvalue. If you don't it will treat s as an
+// casst that it's an lvalue. If you don't, casst will treat s as an
 // rvalue, making it a quoted string literal.
 casst::equal
 (
