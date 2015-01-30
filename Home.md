@@ -4,3 +4,9 @@ The casst wiki provides detailed information on various casst APIs which you'll 
 # Directory
   * [Home](https://github.com/EyeballNetworks/casst/wiki)
     *Provides an overview and introduction to the wiki*
+
+# Contributing
+To clone this wiki for editing:
+```bash
+$ git clone git@github.com:EyeballNetworks/casst.wiki.git
+```
