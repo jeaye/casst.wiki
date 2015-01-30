@@ -4,7 +4,7 @@ NOTE: Each of these queries presented here may be incomplete and may be lacking 
 The casst delete API begins with only one entrypoint.
 
 ```cpp
-casst::delete  // DELETE
+casst::delete_  // DELETE
 ```
 
 The variadic entrypoint function expects a list of lvalue column names. From there, whe need to say whence we're deleting.

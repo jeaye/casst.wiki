@@ -16,6 +16,8 @@ The casst wiki provides detailed information on various casst APIs which you'll 
       *Outlines the update API*
     * [insert](https://github.com/EyeballNetworks/casst/wiki/insert)
       *Outlines the insert API*
+    * [create::keyspace](https://github.com/EyeballNetworks/casst/wiki/create_keyspace)
+      *Outlines the create::keyspace API*
     * [delete](https://github.com/EyeballNetworks/casst/wiki/delete)
       *Outlines the delete API*
     * [and](https://github.com/EyeballNetworks/casst/wiki/and)
