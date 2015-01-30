@@ -1,5 +1,5 @@
 # lvalues and rvalues in casst
-Like in C++, there is a distinction in casst between lvalues and rvalues. lvalues are *typically* on the left-side of an expression, while rvalues are *only* on the right side of an expression. In C++, an lvalue is any value bound to a name. In casst, it's quite similar. Let's look at an example.
+Like in C++, there is a distinction in casst between lvalues and rvalues. lvalues are *typically* on the left side of an expression, while rvalues are *only* on the right side of an expression. In C++, an lvalue is any value bound to a name. In casst, it's quite similar. Let's look at an example.
 
 ## In C++
 ```cpp
@@ -25,15 +25,20 @@ s = { "foo", "bar" } + s;
 ```
 ## In casst
 ```cpp
-// Following the first analogous C++ example, sum can determine the left side is an lvalue and it
-// assumes the right side is an rvalue.
+// Following the first analogous C++ example, sum can determine the
+// left side is an lvalue and it assumes the right side is an rvalue.
 casst::equal("s", casst::sum("s", casst::json::set{ "foo", "bar" }))
 
 // yields: s = s + { 'foo', 'bar' }
 
-// When s, an lvalue, is on the right, you need to explicitly tell casst that it's an lvalue.
-// If you don't it will treat s as an rvalue, making it a quoted string literal
-casst::equal("s", casst::sum(casst::json::set{ "foo", "bar" }, casst::column("s")))
+// When s, an lvalue, is on the right, you need to explicitly tell
+// casst that it's an lvalue. If you don't it will treat s as an
+// rvalue, making it a quoted string literal.
+casst::equal
+(
+  "s",
+  casst::sum(casst::json::set{ "foo", "bar" }, casst::column("s"))
+)
 
 // yields: s = { 'foo', 'bar' } + s
 ```
@@ -46,8 +51,19 @@ As one last example, we'll consider row splices. Row splices are tuple-like sets
 
 ## In casst
 ```cpp
-casst::row_slice(casst::column("foo"), casst::column("bar")) // yields lvalues: ( foo, bar )
-casst::row_slice("foo", "bar") // yields rvalues: ( 'foo', 'bar' )
+casst::row_slice
+(
+  casst::column("foo"),
+  casst::column("bar")
+)
+// yields lvalues: ( foo, bar )
+
+casst::row_slice
+(
+  "foo",
+  "bar"
+)
+// yields rvalues: ( 'foo', 'bar' )
 ```
 
 So, to compare two row slices, one full of lvalues, the other full of rvalues, you need to fill the lvalue row slice with columns. Otherwise, the row slice will assume all items are rvalues.
