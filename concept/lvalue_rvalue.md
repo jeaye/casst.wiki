@@ -3,8 +3,8 @@ Like in C++, there is a distinction in casst between lvalues and rvalues. lvalue
 
 ## C++
 ```cpp
-std::string a{};
-a = "foo"; // a: lvalue; "foo": rvalue
+int a{};
+a = 0; // a: lvalue; 0: rvalue
 ```
 ## casst
 ```cpp
