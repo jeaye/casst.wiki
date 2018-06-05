@@ -1,5 +1,5 @@
 # insert
-NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/EyeballNetworks/casst/wiki/to_string).
+NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/jeaye/casst/wiki/to_string).
 
 The casst insert API begins with only one entrypoint.
 
@@ -21,7 +21,7 @@ casst::insert("users", casst::columns("id", "todo")).
 After this, you'll be able to specify a couple of options.
 
 ### using
-Very similar to [update's using](https://github.com/EyeballNetworks/casst/wiki/update#using), this expects a variadic number of options that must be separated using `casst::and_`.
+Very similar to [update's using](https://github.com/jeaye/casst/wiki/update#using), this expects a variadic number of options that must be separated using `casst::and_`.
 ```cpp
 casst::insert("users", casst::columns("alive")).
   values(true).

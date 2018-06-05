@@ -1,5 +1,5 @@
 # delete
-NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/EyeballNetworks/casst/wiki/to_string).
+NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/jeaye/casst/wiki/to_string).
 
 The casst delete API begins with only one entrypoint.
 
@@ -51,7 +51,7 @@ casst::delete_().from("turb").if_exists()
 ```
 
 ### using_timestamp
-Very similar to [update's using](https://github.com/EyeballNetworks/casst/wiki/update#using), except this doesn't allow for TTL, so timestamp become part of the function name.
+Very similar to [update's using](https://github.com/jeaye/casst/wiki/update#using), except this doesn't allow for TTL, so timestamp become part of the function name.
 ```cpp
 casst::delete_().from("people").using_timestamp(476500).
   where(casst::equal("alive", false))

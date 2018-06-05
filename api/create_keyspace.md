@@ -1,5 +1,5 @@
 # create::keyspace
-NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/EyeballNetworks/casst/wiki/to_string).
+NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/jeaye/casst/wiki/to_string).
 
 The casst create::keyspace API begins with two entrypoints.
 

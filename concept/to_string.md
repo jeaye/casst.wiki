@@ -3,4 +3,4 @@ casst works in a fashion that makes it a string builder. A glorified string conc
 
 In each query, to get the rendered string, you must call the `to_string` member. **The query types themselves are not convertible to strings.** Some query types don't have `to_string` members because they don't represent complete queries (perhaps they're just composition wrappers).
 
-For each query type, see the documentation here on the wiki. You might also consider looking at the [test cases](https://github.com/EyeballNetworks/casst/tree/master/test/include).
+For each query type, see the documentation here on the wiki. You might also consider looking at the [test cases](https://github.com/jeaye/casst/tree/master/test/include).

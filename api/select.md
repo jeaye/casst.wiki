@@ -1,5 +1,5 @@
 # select
-NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/EyeballNetworks/casst/wiki/to_string).
+NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/jeaye/casst/wiki/to_string).
 
 The casst select API begins with a few different entrypoints.
 
@@ -19,7 +19,7 @@ casst::select("foo", "bar").from("kitty")
 After this, you have the choice of a few functions and the order you choose is up to you. The supported members are enumerated below.
 
 ### where
-This accepts a variadic number of arguments which are conditions for filtering results. Generally, you'll AND them together using either form of [`casst::and_`](https://github.com/EyeballNetworks/casst/wiki/and).
+This accepts a variadic number of arguments which are conditions for filtering results. Generally, you'll AND them together using either form of [`casst::and_`](https://github.com/jeaye/casst/wiki/and).
 ```cpp
 casst::select("foo", "bar").from("kitty").
   where(casst::equal("spam", "eggs"))

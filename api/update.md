@@ -1,5 +1,5 @@
 # update
-NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/EyeballNetworks/casst/wiki/to_string).
+NOTE: Each of these queries presented here may be incomplete and may be lacking the final rendering call: [to_string](https://github.com/jeaye/casst/wiki/to_string).
 
 The casst update API begins with only one entrypoint.
 
@@ -10,7 +10,7 @@ casst::update  // UPDATE
 The entrypoint function expects a single table name. From there, you have two options.
 
 ### using
-The variadic using function expects one or more `casst::option` items, which are either `ttl` or `timestamp` and must be combined with a [`casst::and_`](https://github.com/EyeballNetworks/casst/wiki/and).
+The variadic using function expects one or more `casst::option` items, which are either `ttl` or `timestamp` and must be combined with a [`casst::and_`](https://github.com/jeaye/casst/wiki/and).
 ```cpp
 casst::update("foo").using_(casst::option::ttl(0))
 
